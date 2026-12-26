@@ -1,8 +1,8 @@
 <h1 align="center">CorvCAD</h1>
 
 <p align="center">
-  <strong>From the first wire to the box that holds it.</strong><br>
-  A touch-first workspace for iPad that carries an electronic design from schematic, to circuit board, to enclosure.<br>
+  <strong>From the first wire to the box that holds it.</strong><br><br>
+  A touch-first workspace for iPad that carries an electronic design from schematic, to circuit board, to enclosure.<br><br>
   A <a href="https://corvusar.com">Corvusar</a> project.
 </p>
 
