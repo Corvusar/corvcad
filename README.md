@@ -1,8 +1,7 @@
-<p align="center">
-  <img src="docs/images/corvcad-icon.svg" alt="CorvCAD" width="96">
-</p>
-
-<h1 align="center">CorvCAD</h1>
+<h1 align="center">
+  <img src="docs/images/corvcad-icon.svg" alt="" width="136"><br>
+  CorvCAD
+</h1>
 
 <p align="center">
   <strong>From the first wire to the box that holds it.</strong><br><br>
