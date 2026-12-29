@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/images/corvcad-icon.svg" alt="CorvCAD" width="96">
+</p>
+
 <h1 align="center">CorvCAD</h1>
 
 <p align="center">

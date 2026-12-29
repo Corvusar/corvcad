@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" width="420" height="420">
+  <defs>
+    <linearGradient id="corvcad-steel" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#f2f2f5" />
+      <stop offset="22%" stop-color="#c9c9d1" />
+      <stop offset="48%" stop-color="#76767f" />
+      <stop offset="72%" stop-color="#bebec7" />
+      <stop offset="100%" stop-color="#52525a" />
+    </linearGradient>
+    <linearGradient id="corvcad-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b8b94" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#484850" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#c9a56d" stop-opacity="0.5" />
+    </linearGradient>
+    <linearGradient id="corvcad-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff4dc" />
+      <stop offset="45%" stop-color="#e8c48c" />
+      <stop offset="100%" stop-color="#9e7a47" />
+    </linearGradient>
+    <radialGradient id="corvcad-node" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fff6e2" />
+      <stop offset="55%" stop-color="#e8c48c" />
+      <stop offset="100%" stop-color="#8f6b3a" />
+    </radialGradient>
+  </defs>
+  <path
+    d="M 332 62 H 156 L 68 150 V 270 L 156 358 H 332 V 326 H 170 L 100 256 V 164 L 170 94 H 332 Z"
+    fill="url(#corvcad-steel)"
+    stroke="url(#corvcad-rim)"
+    stroke-width="3"
+  />
+  <path
+    d="M 296 112 H 178 L 118 172 V 248 L 178 308 H 296"
+    fill="none"
+    stroke="url(#corvcad-gold)"
+    stroke-width="8"
+    stroke-linejoin="miter"
+  />
+  <path
+    d="M 172 244 L 238 178 L 304 244"
+    fill="none"
+    stroke="url(#corvcad-gold)"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="172" cy="244" r="10.5" fill="url(#corvcad-node)" />
+  <circle cx="304" cy="244" r="10.5" fill="url(#corvcad-node)" />
+  <circle cx="238" cy="178" r="18.5" fill="url(#corvcad-node)" />
+</svg>
